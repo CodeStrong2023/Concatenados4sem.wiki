@@ -1,4 +1,4 @@
-Welcome to the Concatenados4sem wiki!
+Welcome to the Concatenados 4to semestre wiki!
 
 Creamos repositorios de cada integrante, complementamos creando un proyecto y dando las tareas de cada semana, de modo cíclico. Además creamos una guía en la wiki para cada semana.
 
